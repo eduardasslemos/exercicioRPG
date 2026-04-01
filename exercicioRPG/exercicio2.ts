@@ -1,5 +1,5 @@
-import { Heroi } from "./exercio.ts";
+import { Heroi } from "./Heroi";
 
-const espadachim: Heroi = new Heroi ("Gilberto", "Espadachim", 20, 10);
+const espadachim: Heroi = new Heroi ("Gilberto", "Espadachim", 20, 10, 0);
 
 espadachim.atacar();
